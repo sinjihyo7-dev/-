@@ -1,0 +1,6 @@
+{
+  "name": "스포룰즈 체육교실",
+  "description": "체육 수업 종목별 규칙 시각화, 인터랙티브 시뮬레이션, 퀴즈, 실시간 AI 튜터 및 레벨업 성취도 학습 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
